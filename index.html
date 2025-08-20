@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+    <header>
+        <div class="title">
+            <h1>Drogaria.</h1>
+        </div>
+        <nav class="search-input ">
+            <input placeholder="Pesquise o produto ou código" />
+        </nav>
+        <div class="hello">
+            <p>Olá, Admin</p>
+        </div>
+    </header>
+    <div class="all">
+
+        <aside>
+            <ul class="menu-list">
+                <li class="item active" onclick=" mostrarConteudoDashboard('dashboard')">Dashboard</li>
+                <li id="button-venda" class="item" onclick="mostrarConteudo('vendas')">Vendas</li>
+                <li class="item" onclick=" mostrarConteudoProducts('products')">Produtos</li>
+                <li class="item" onclick="mostrarConteudoClients('clients')">Clientes</li>
+            </ul>
+        </aside>
+        <main class="container">
+            <div class="box-itens">
+                <div class="box">
+                    <h4>Vendas Hoje</h4>
+                    <p>R$ 0</p>
+                </div>
+                <div class="box">
+                    <h4>Itens em estoque</h4>
+                    <p>0</p>
+                </div>
+                <div class="box">
+                    <h4>Produtos Vencidos</h4>
+                    <p>0</p>
+                </div>
+
+                <div class="box">
+                    <h4>Produtos pendentes</h4>
+                    <p>0</p>
+                </div>
+            </div boxitens>
+
+            <div class="two-tables">
+
+                <div class="table-products">
+                    <table>
+                        <tr>
+                            <th>Produtos mais vendidos</th>
+                        </tr>
+                        <tr>
+                            <td>Dipirona 1g</td>
+                            <td>50</td>
+                        </tr>
+                        <tr>
+                            <td>Dipirona 1g</td>
+                            <td>50</td>
+                        </tr>
+                        <tr>
+                            <td>Dipirona 1g</td>
+                            <td>50</td>
+                        </tr>
+                        <tr>
+                            <td>Dipirona 1g</td>
+                            <td>50</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div id="table-product2" class="table-products">
+                    <table>
+                        <tr>
+                            <th>Movimentações recentes</th>
+                        </tr>
+                        <tr>
+                            <td class="title-td">Data</td>
+                            <td class="title-td">Tipo</td>
+                            <td class="title-td">Produto</td>
+                            <td class="title-td">Qtd</td>
+                            <td class="title-td">Valor</td>
+                        </tr>
+                        <tr>
+                            <td>10/08/2025</td>
+                            <td>Venda</td>
+                            <td>Dipirona 1g</td>
+                            <td>2</td>
+                            <td>R$ 12,00</td>
+                        </tr>
+                        <tr>
+                            <td>10/08/2025</td>
+                            <td>Compra</td>
+                            <td>Dipirona 1g</td>
+                            <td>50</td>
+                            <td>R$ 200,00</td>
+                        </tr>
+                        <tr>
+                            <td>10/08/2025</td>
+                            <td>Compra</td>
+                            <td>Dipirona 1g</td>
+                            <td>50</td>
+                            <td>R$ 200,00</td>
+                        </tr>
+                        <tr>
+                            <td>10/08/2025</td>
+                            <td>Compra</td>
+                            <td>Dipirona 1g</td>
+                            <td>50</td>
+                            <td>R$ 200,00</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+            <div class="conteudoVendas">
+                <h1>Vendas</h1>
+                <table class="sell">
+                    <tr>
+                        <th>Produto</th>
+                        <th>qtd</th>
+                        <th>valor</th>
+                        <th>Data</th>
+                    </tr>
+                    <tr>
+                        <td>Dipirona 1g</td>
+                        <td>3</td>
+                        <td>R$ 6,00</td>
+                        <td>13/08/2025 17:30</td>
+                    </tr>
+                    <tr>
+                        <td>Dipirona 1g</td>
+                        <td>3</td>
+                        <td>R$ 6,00</td>
+                        <td>13/08/2025 17:30</td>
+                    </tr>
+                    <tr>
+                        <td>Dipirona 1g</td>
+                        <td>3</td>
+                        <td>R$ 6,00</td>
+                        <td>13/08/2025 17:30</td>
+                    </tr>
+                    <tr>
+                        <td>Dipirona 1g</td>
+                        <td>3</td>
+                        <td>R$ 6,00</td>
+                        <td>13/08/2025 17:30</td>
+                    </tr>
+                    <tr>
+                        <td>Dipirona 1g</td>
+                        <td>3</td>
+                        <td>R$ 6,00</td>
+                        <td>13/08/2025 17:30</td>
+                    </tr>
+                    <tr>
+                        <td>Dipirona 1g</td>
+                        <td>3</td>
+                        <td>R$ 6,00</td>
+                        <td>13/08/2025 17:30</td>
+                    </tr>
+                    <tr>
+                        <td>Dipirona 1g</td>
+                        <td>3</td>
+                        <td>R$ 6,00</td>
+                        <td>13/08/2025 17:30</td>
+                    </tr>
+                    <tr>
+                        <td>Dipirona 1g</td>
+                        <td>3</td>
+                        <td>R$ 6,00</td>
+                        <td>13/08/2025 17:30</td>
+                    </tr>
+                    <tr>
+                        <td>Dipirona 1g</td>
+                        <td>3</td>
+                        <td>R$ 6,00</td>
+                        <td>13/08/2025 17:30</td>
+                    </tr>
+                    <tr>
+                        <td>Dipirona 1g</td>
+                        <td>3</td>
+                        <td>R$ 6,00</td>
+                        <td>13/08/2025 17:30</td>
+                    </tr>
+                    <tr>
+                        <td>Dipirona 1g</td>
+                        <td>3</td>
+                        <td>R$ 6,00</td>
+                        <td>13/08/2025 17:30</td>
+                    </tr>
+                    <tr>
+                        <td>Dipirona 1g</td>
+                        <td>3</td>
+                        <td>R$ 6,00</td>
+                        <td>13/08/2025 17:30</td>
+                    </tr>
+                    <tr>
+                        <td>Dipirona 1g</td>
+                        <td>3</td>
+                        <td>R$ 6,00</td>
+                        <td>13/08/2025 17:30</td>
+                    </tr>
+                    <tr>
+                        <td>Dipirona 1g</td>
+                        <td>3</td>
+                        <td>R$ 6,00</td>
+                        <td>13/08/2025 17:30</td>
+                    </tr>
+                    <tr>
+                        <td>Dipirona 1g</td>
+                        <td>3</td>
+                        <td>R$ 6,00</td>
+                        <td>13/08/2025 17:30</td>
+                    </tr>
+                    <tr>
+                        <td>Dipirona 1g</td>
+                        <td>3</td>
+                        <td>R$ 6,00</td>
+                        <td>13/08/2025 17:30</td>
+                    </tr>
+                    <tr>
+                        <td>Dipirona 1g</td>
+                        <td>3</td>
+                        <td>R$ 6,00</td>
+                        <td>13/08/2025 17:30</td>
+                    </tr>
+                    <tr>
+                        <td>Dipirona 1g</td>
+                        <td>3</td>
+                        <td>R$ 6,00</td>
+                        <td>13/08/2025 17:30</td>
+                    </tr>
+                    <tr>
+                        <td>Dipirona 1g</td>
+                        <td>3</td>
+                        <td>R$ 6,00</td>
+                        <td>13/08/2025 17:30</td>
+                    </tr>
+                    <tr>
+                        <td>Dipirona 1g</td>
+                        <td>3</td>
+                        <td>R$ 6,00</td>
+                        <td>13/08/2025 17:30</td>
+                    </tr>
+                    <tr>
+                        <td>Dipirona 1g</td>
+                        <td>3</td>
+                        <td>R$ 6,00</td>
+                        <td>13/08/2025 17:30</td>
+                    </tr>
+                </table>
+            </div>
+            <div class="conteudoProducts">
+                <div class="form-product">
+                    <form method="post">
+                        <h1>Adicionar Produto</h1>
+                        <label>Nome do Produto</label><input required type="text">
+                        <label>Quantidade</label><input required type="number">
+                        <label>Codigo de barra</label><input required type="number">
+                        <button onclick="alertProduct()" type="submit">Adicionar</button>
+                    </form>
+                </div>
+                <table class="table-gerenciar">
+                    <tr>
+                        <th>Lista de produtos</th>
+                        <th>Editar</th>
+                    </tr>
+                    <tr>
+                        <td>Dipirona</td>
+                        <td><button class="button-add">+</button>1<button class="button-remove">-</button></td>
+                    </tr>
+                    <tr>
+                        <td>Dipirona</td>
+                        <td><button class="button-add">+</button>1<butt on class="button-remove">-</butt>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Dipirona</td>
+                        <td><button class="button-add">+</button>1<button class="button-remove">-</button></td>
+                    </tr>
+                    <tr>
+                        <td>Dipirona</td>
+                        <td><button class="button-add">+</button>1<button class="button-remove">-</button></td>
+                    </tr>
+                    <tr>
+                        <td>Dipirona</td>
+                        <td><button class="button-add">+</button>1<button class="button-remove">-</button></td>
+                    </tr>
+                    <tr>
+                        <td>Dipirona</td>
+                        <td><button class="button-add">+</button>1<button class="button-remove">-</button></td>
+                    </tr>
+                    <tr>
+                        <td>Dipirona</td>
+                        <td><button class="button-add">+</button>1<button class="button-remove">-</button></td>
+                    </tr>
+                    <tr>
+                        <td>Dipirona</td>
+                        <td><button class="button-add">+</button>1<button class="button-remove">-</button></td>
+                    </tr>
+                    <tr>
+                        <td>Dipirona</td>
+                        <td><button class="button-add">+</button>1<button class="button-remove">-</button></td>
+                    </tr>
+                </table>
+            </div>
+            <div class="conteudoClient" style="display: none;">
+                <form>
+                    <h1>Cadastro de Cliente</h1>
+                    <label>Nome Completo</label><input type="text">
+                    <label>Telefone</label><input type="tel">
+                    <label>Endereço</label><input type="text">
+                    <label>Saldo em aberto</label><input>
+                    <button onclick="prompt('Nome do produto')">Historico de débitos</button>
+                </form>
+                <table class="list-clients">
+                    <tr>
+                        <th>Nome</th>
+                        <th>Telefone</th>
+                        <th>Endereço</th>
+                        <th>Saldo em aberto</th>
+                    </tr>
+                    <tr>
+                        <td>Cliclano de fulano</td>
+                        <td>(12) 1727178773</td>
+                        <td>Avenida 12 numero 19</td>
+                        <td>R$ 250,00</td>
+                    </tr>
+                    <tr>
+                        <td>Cliclano de fulano</td>
+                        <td>(12) 1727178773</td>
+                        <td>Avenida 12 numero 19</td>
+                        <td>R$ 250,00</td>
+                    </tr>
+                    <tr>
+                        <td>Cliclano de fulano</td>
+                        <td>(12) 1727178773</td>
+                        <td>Avenida 12 numero 19</td>
+                        <td>R$ 250,00</td>
+                    </tr>
+                    <tr>
+                        <td>Cliclano de fulano</td>
+                        <td>(12) 1727178773</td>
+                        <td>Avenida 12 numero 19</td>
+                        <td>R$ 250,00</td>
+                    </tr>
+                    <tr>
+                        <td>Cliclano de fulano</td>
+                        <td>(12) 1727178773</td>
+                        <td>Avenida 12 numero 19</td>
+                        <td>R$ 250,00</td>
+                    </tr>
+                    <tr>
+                        <td>Cliclano de fulano</td>
+                        <td>(12) 1727178773</td>
+                        <td>Avenida 12 numero 19</td>
+                        <td>R$ 250,00</td>
+                    </tr>
+                    <tr>
+                        <td>Cliclano de fulano</td>
+                        <td>(12) 1727178773</td>
+                        <td>Avenida 12 numero 19</td>
+                        <td>R$ 250,00</td>
+                    </tr>
+                    <tr>
+                        <td>Cliclano de fulano</td>
+                        <td>(12) 1727178773</td>
+                        <td>Avenida 12 numero 19</td>
+                        <td>R$ 250,00</td>
+                    </tr>
+                </table>
+            </div>
+            <div class="conteudoFornecedores">
+                <h1>Fornecedores</h1>
+            </div>
+            <div class="conteudoRelatorios">
+                <h1>Relatorios</h1>
+            </div>
+            <div class="conteudoSettings">
+                <h1>Configurações</h1>
+            </div>
+    </div table>
+    </div all>
+    </main>
+</body>
+<script src="./script.js"></script>
+</html>
